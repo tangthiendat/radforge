@@ -29,7 +29,8 @@ HTML is the default because a long artifact is easier to read, scan, and share a
 ## Visual Guidance
 
 - use it where it adds signal: a status or severity table, a diagram, an option-comparison grid, a before/after layout
-- define colors as CSS variables and support dark mode with `prefers-color-scheme`
+- use a light theme by default, even when the reader's system is in dark mode; add a dark theme only when the user asks, as a `prefers-color-scheme: dark` block that redefines the color variables
+- define colors as CSS variables so a theme change only touches the variables
 - pair every status color with a text label such as `High`, `pass`, or `blocked`
 - keep a readable width (about 860px), work at phone width, and stay legible when printed
 - optimize for someone reading it once; put the outcome or verdict near the top, then details
@@ -51,7 +52,7 @@ Rules:
 
 - hand-written inline `<svg>` with `viewBox`, `width="100%"`, `role="img"`, and a `<title>`; no Mermaid or other render libraries, since they need external scripts
 - draw the real mechanism with the actual component, file, or step names, not generic boxes
-- use `currentColor` and CSS variables for strokes and fills so dark mode works; keep text colors at 4.5:1 contrast or better in both themes
+- use `currentColor` and CSS variables for strokes and fills so diagrams follow the theme; keep text colors at 4.5:1 contrast or better against their background
 - give every `id` inside an SVG (markers, gradients) a name unique to that diagram, such as `arrow-request-flow`, so several diagrams on one page do not collide
 - label every node in text; when color encodes severity or status, add the text label and a small legend
 - keep each diagram to about 12 nodes; split a larger one by phase or component
@@ -101,7 +102,7 @@ Annotated diff with a margin note:
 <title>Artifact Title</title>
 <style>
   :root { --bg:#fbfbf9; --fg:#1d1f21; --muted:#5f6368; --line:#e3e3df; --code:#f1f1ed; --add:#1a7f37; --del:#cf222e; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#16181b; --fg:#e6e6e3; --muted:#9aa0a6; --line:#2c2f33; --code:#202327; --add:#3fb950; --del:#ff7b72; } }
+  :root { color-scheme:light; }
   body { background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, sans-serif; margin:0; padding:2rem 1rem; }
   main { max-width:860px; margin:0 auto; }
   h2 { border-bottom:1px solid var(--line); padding-bottom:.25rem; }
