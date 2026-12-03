@@ -4,7 +4,7 @@ description: Use when the Radforge workflow is installed and the current task ma
 maturity: core
 kind: bootstrap
 owner: radforge
-lastReviewed: "2026-11-27"
+lastReviewed: "2026-12-03"
 compatibility: bootstrap routing and repo-local workflow contracts
 ---
 

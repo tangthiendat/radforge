@@ -72,10 +72,22 @@ When the user asks for a shorter workflow, state what is skipped and the resulti
 ## Artifacts
 
 - a location the user names always wins; use it as given and do not move or rename it
-- otherwise use the repository's existing locations and formats for specs and plans
+- otherwise use the repository's existing locations for specs and plans
 - when neither exists, default to `docs/radforge/specs/` and `docs/radforge/plans/`, and name any newly created location in the closeout
 - write a plan when the work is multi-phase, risky, spans dependent files or components, is likely to be resumed or handed off, or the user asks for one
 - keep a lightweight plan in chat only when the work is short, low-risk, and unlikely to be reused
+
+## Artifact Format
+
+Choose the format of a file artifact (spec, plan, or a saved review, validation, or migration report) in this order:
+
+1. the user's choice always wins: an explicit format request, a decline of HTML, or the extension of a path the user names
+2. an explicit format rule in repository-local instructions or project docs; existing `.md` files alone are not such a rule
+3. otherwise write a single self-contained HTML file, following the `use-radforge` skill's `references/html-artifacts.md`
+4. fall back to Markdown when HTML is declined or not workable, using the same template headings
+
+- when resuming or updating an existing artifact, keep its current format unless the user asks to convert it
+- chat replies stay Markdown; the templates define the sections for both formats
 
 ## Evidence
 

@@ -4,7 +4,7 @@ description: Use when work is multi-step, risky, or dependency-heavy. Turn an ap
 maturity: core
 kind: workflow
 owner: radforge
-lastReviewed: "2026-11-27"
+lastReviewed: "2026-12-03"
 compatibility: bootstrap routing and repo-local workflow contracts
 ---
 
@@ -72,11 +72,12 @@ Choose the location in this order:
 When a written plan is required:
 
 1. use the filename the user gave, or choose a focused filename under the chosen location
-2. use the canonical template headings in execution order
-3. include the file map near the top
-4. include validation steps for each meaningful phase
-5. read the plan back once for gaps, contradictions, and missing checkpoints
-6. tell the user where the finalized plan lives before handing off
+2. choose HTML or Markdown with the contract's Artifact Format rule; for HTML, follow the `use-radforge` skill's `references/html-artifacts.md` and add a task dependency diagram when tasks depend on each other
+3. use the canonical template headings in execution order
+4. include the file map near the top
+5. include validation steps for each meaningful phase
+6. read the plan back once for gaps, contradictions, and missing checkpoints
+7. tell the user where the finalized plan lives before handing off
 
 ## Guardrails
 

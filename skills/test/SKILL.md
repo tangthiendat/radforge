@@ -4,7 +4,7 @@ description: Use when there is meaningful behavior or regression risk to validat
 maturity: core
 kind: workflow
 owner: radforge
-lastReviewed: "2026-11-27"
+lastReviewed: "2026-12-03"
 compatibility: bootstrap routing and repo-local workflow contracts
 ---
 
@@ -84,7 +84,7 @@ Load the `use-radforge` skill's `references/workflow-contract.md` once per task,
 ## Supporting Files
 
 - read `references/validation-tiers.md` when you need help choosing the smallest sufficient validation depth
-- use `templates/validation-report-template.md` as the default output shape for non-trivial validation
+- use `templates/validation-report-template.md` as the default output shape for non-trivial validation; when saving it to a file, choose HTML or Markdown with the contract's Artifact Format rule, and for HTML follow the `use-radforge` skill's `references/html-artifacts.md` with a pass, fail, or skipped mark on every check
 - read `references/example-validation-report.md` when the template alone is too abstract and you need a concrete filled example
 
 ## Output Contract
