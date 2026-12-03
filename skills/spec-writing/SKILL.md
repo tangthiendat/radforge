@@ -4,7 +4,7 @@ description: Use when approved or nearly approved direction needs a durable desi
 maturity: core
 kind: design
 owner: radforge
-lastReviewed: "2026-11-27"
+lastReviewed: "2026-12-03"
 compatibility: bootstrap routing and repo-local workflow contracts
 ---
 
@@ -63,6 +63,8 @@ Choose the location in this order:
 1. the path the user names, used as given
 2. the repository's existing spec folder
 3. `docs/radforge/specs/`
+
+Choose HTML or Markdown with the contract's Artifact Format rule. For HTML, follow the `use-radforge` skill's `references/html-artifacts.md` and add an architecture or data-flow diagram of the proposed design when it crosses components.
 
 ## Guardrails
 

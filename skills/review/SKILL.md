@@ -4,7 +4,7 @@ description: Use when existing changes, artifacts, or workflows need bug, regres
 maturity: core
 kind: quality
 owner: radforge
-lastReviewed: "2026-11-27"
+lastReviewed: "2026-12-03"
 compatibility: bootstrap routing and repo-local workflow contracts
 ---
 
@@ -56,7 +56,7 @@ Load the `use-radforge` skill's `references/workflow-contract.md` once per task,
 
 - read `references/review-checklist.md` for a focused bug, regression, and rollout-risk checklist
 - read `references/severity-guide.md` when you need consistent severity wording
-- use `templates/review-report-template.md` when the review is non-trivial
+- use `templates/review-report-template.md` when the review is non-trivial; when saving it to a file, choose HTML or Markdown with the contract's Artifact Format rule, and for HTML follow the `use-radforge` skill's `references/html-artifacts.md` with annotated diff snippets and severity-marked notes
 - read `references/example-review-report.md` when you need a concrete example of the expected output shape
 
 ## Output Contract

@@ -124,6 +124,15 @@ A written plan in `docs/plans/` is required when any of the following are true:
 
 Lightweight plans may stay in chat only when the work is short, low-risk, and unlikely to need reuse.
 
+Artifact format for specs, plans, and saved review, validation, or migration reports:
+
+1. the user's choice always wins: an explicit format request, a decline of HTML, or the extension of a path the user names
+2. an explicit format rule in repository-local instructions or project docs; existing `.md` files alone are not such a rule
+3. otherwise write a single self-contained HTML file, following `skills/use-radforge/references/html-artifacts.md`
+4. fall back to Markdown when HTML is declined or not workable, using the same template headings
+
+When resuming or updating an existing artifact, keep its current format unless the user asks to convert it. Chat replies stay Markdown; the templates define the sections for both formats.
+
 ## Evidence And Validation Rules
 
 - do not claim success without fresh evidence
@@ -154,7 +163,7 @@ Every non-trivial workflow result should report the relevant subset of:
 - do not add compatibility layers unless there is a concrete need
 - do not expose or commit secrets, credentials, tokens, or private environment files
 - keep skills focused on one coherent job
-- prefer standard markdown and simple scripts over unnecessary complexity
+- prefer standard markdown for skill files and simple scripts over unnecessary complexity
 
 ## Closeout Rule
 

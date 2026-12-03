@@ -4,7 +4,7 @@ description: Use when the main job is moving from an old path to a new one with 
 maturity: core
 kind: operational
 owner: radforge
-lastReviewed: "2026-11-27"
+lastReviewed: "2026-12-03"
 compatibility: bootstrap routing and repo-local workflow contracts
 ---
 
@@ -62,7 +62,7 @@ Load the `use-radforge` skill's `references/workflow-contract.md` once per task,
 
 ## Supporting Files
 
-- use `templates/migration-template.md` when the migration summary is non-trivial
+- use `templates/migration-template.md` when the migration summary is non-trivial; when saving it to a file, choose HTML or Markdown with the contract's Artifact Format rule, and for HTML follow the `use-radforge` skill's `references/html-artifacts.md` with a current, transitional, and target state diagram and a cutover and rollback timeline
 - read `references/migration-patterns.md` when you need stronger cutover, compatibility, or rollback framing
 - read `references/example-migration.md` when the template alone is too abstract
 

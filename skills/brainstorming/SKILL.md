@@ -4,7 +4,7 @@ description: Use when a task is unclear, under-specified, or has multiple reason
 maturity: core
 kind: workflow
 owner: radforge
-lastReviewed: "2026-11-27"
+lastReviewed: "2026-12-03"
 compatibility: bootstrap routing and repo-local workflow contracts
 ---
 
@@ -60,6 +60,7 @@ Load the `use-radforge` skill's `references/workflow-contract.md` once per task,
 ## Supporting Files
 
 - read `references/patterns.md` when you need question patterns, approach comparison structure, or approval-gate wording
+- when three or more options or a visual choice would be clearer side by side, you may also write an HTML comparison grid following the `use-radforge` skill's `references/html-artifacts.md`, unless the user prefers Markdown; save it to the path the user names, otherwise to the spec folder chosen as in `spec-writing`, name the saved path in chat, keep the chat answer complete, and ask for approval in chat
 
 ## Output Contract
 

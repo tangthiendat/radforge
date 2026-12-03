@@ -46,7 +46,14 @@ SHARED_RULES = [
     ("escalate: scope", "scope grows beyond a few obvious steps"),
     ("escalate: validation", "validation fails"),
     ("optional review", "optional last step"),
+    ("format: user choice wins", "the user's choice always wins: an explicit format request, a decline of html, or the extension of a path the user names"),
+    ("format: html default", "otherwise write a single self-contained html file"),
+    ("format: markdown fallback", "fall back to markdown when html is declined or not workable"),
+    ("format: resume keeps format", "keep its current format unless the user asks to convert it"),
 ]
+
+# references that live in use-radforge and are cited from every skill
+SHARED_REFS = {"references/workflow-contract.md", "references/html-artifacts.md"}
 
 STALE = re.compile(r"(?<!un)install\.(sh|ps1)|providers/\*|manifest\.json")
 
@@ -101,9 +108,9 @@ def check_supporting_refs():
     problems = []
     for path in skill_files():
         for ref in set(re.findall(r"`((?:references|templates)/[A-Za-z0-9_.-]+\.md)`", path.read_text())):
-            if ref == "references/workflow-contract.md":
-                continue
-            if not (path.parent / ref).is_file():
+            # only the named shared references may resolve from use-radforge
+            base = SKILLS / "use-radforge" if ref in SHARED_REFS else path.parent
+            if not (base / ref).is_file():
                 problems.append(f"{path.relative_to(ROOT)}: referenced file '{ref}' does not exist")
     return problems
 

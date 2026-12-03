@@ -262,4 +262,5 @@ npx skills update -g -y
 
 - the uninstall scripts use the stored provider state files in `~/.radforge/providers/` to remove only Radforge-managed assets from old script installs
 - specs and plans go to a path you name, otherwise to your repository's existing spec or plan folder, otherwise to `docs/radforge/specs/` or `docs/radforge/plans/`
+- specs, plans, and saved reports are written as self-contained HTML with diagrams where they help, unless you ask for Markdown or your repository's instructions say Markdown; Markdown stays a full fallback with the same sections
 - actual skill auto-invocation still depends on the provider surfacing installed skills to the model for that session
